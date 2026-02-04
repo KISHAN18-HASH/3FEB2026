@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>parent child relationship</title>
+    <style>
+        #p{
+            width: 400px;
+            height: 400px;
+            background-color: aqua;
+        }
+
+        #c1{
+          width: 200px;
+            height: 200px;
+            background-color: red;
+        }
+
+        #c2{
+            width: 200px;
+            height: 200px;
+            background: purple;
+        }
+
+        #cc1{
+            width: 100px;
+            height: 100px;
+            background: greenyellow;
+        }
+
+        #cc2{
+            width: 100px;
+            height: 100px;
+            background: pink;
+        }
+
+
+        #p:hover #c1{
+            background: green;
+            border-radius: 200px;
+        }
+
+        #p:hover #c2{
+            background-color: blue;
+            border-radius: 200px;
+        }
+      
+        #p:hover #cc1{
+            background: red;
+        }
+
+         #p:hover #cc2{
+            background: navy;
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- how to create parent child relationship in html -->
+     <div id="p">
+
+        <div id="c1">
+        <div id="cc1"></div>
+        </div>
+
+        <div id="c2">
+         <div id="cc2"></div>   
+        </div>
+
+    </div>
+
+</body>
+</html>
